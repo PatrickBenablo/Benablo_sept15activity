@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness Tracker</title>
+</head>
+<body>
+  <h2>Fitness Tracker Demo</h2>
+  <script>
+    function show(msg) {
+      console.log(msg);
+    }
+    //part3-task1,2,3
+    function caloriesBurned(minutes){
+      return minutes * 5;
+    }
+    let burn = caloriesBurned(60);
+    show("Calories in 1hr: " + burn);
+    function isGoalMet(steps){
+      return steps >= 10000;
+    }
+    show("12000 steps goal? " + isGoalMet(12000));
+    show("8000 steps goal? " + isGoalMet(8000));
+    </script>
+</body>
+</html>

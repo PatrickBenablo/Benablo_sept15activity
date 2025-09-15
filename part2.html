@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness Tracker</title>
+</head>
+<body>
+  <h2>Fitness Tracker Demo</h2>
+  <script>
+    function show(msg) {
+      console.log(msg);
+    }
+    //part2-task1,2,3
+    function logWorkout(activity = "Unknown Activity", duration){
+      show("I did " + activity + " for " + duration + " minutes.");
+    }
+    logWorkout("Jogging", 20);
+    logWorkout("Zumba", 40);
+    logWorkout(undefined, 15);
+    </script>
+</body>
+</html>

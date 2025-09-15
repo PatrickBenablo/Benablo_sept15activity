@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Fitness Tracker</title>
+</head>
+<body>
+  <h2>Fitness Tracker Demo</h2>
+  <script>
+    function show(msg) {
+      console.log(msg);
+    }
+    //part4-task1,2,3
+    function multiplyCalories(rate, min){
+      return rate * min;
+    }
+    function dailyCalories(rate, min){
+      return multiplyCalories(rate, min) + 50;
+    }
+    show("Daily calories: " + dailyCalories(8, 30));
+    </script>
+</body>
+</html>
